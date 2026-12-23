@@ -1,0 +1,1 @@
+{"targets":[{"name":"Example site","url":"https://example.com"},{"expected_status":[200],"name":"Local dev server","url":"http://127.0.0.1:8000/"}]}
